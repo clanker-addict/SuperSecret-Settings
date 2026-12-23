@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "supersecret",
+  "version": "1.0.0",
+  "name": "Super Secret Shaders",
+  "description": "Client-side screen effects from the old Super Secret Settings.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.supersecret.SuperSecret"] },
+  "mixins": ["supersecret.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "26.2", "fabric-api": "*" }
+}

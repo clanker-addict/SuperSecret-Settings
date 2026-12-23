@@ -1,0 +1,42 @@
+Super Secret Settings shaders, restored for Minecraft 1.21.2 - 26.3
+
+The old Super Secret Settings post effects were removed from the game after 1.20.x.
+This pack ports them to the post effect system used by 1.21.2 and newer.
+For Minecraft 1.21 / 1.21.1 use the separate "SuperSecretShaders-1.21.1" pack instead.
+
+How it works
+  Each effect is a post effect at assets/minecraft/post_effect/<name>.json.
+  Load an effect by its id: minecraft:<name>  (for example minecraft:pencil).
+
+Included effects (20)
+  antialias
+  art
+  bits
+  blobs
+  blobs2
+  bumpy
+  color_convolve
+  deconverge
+  desaturate
+  flip
+  fxaa
+  green
+  notch
+  ntsc
+  outline
+  pencil
+  phosphor
+  scan_pincushion
+  sobel
+  wobble
+
+Supported versions
+  One overlay folder per shader format, so this single pack functions for:
+    Minecraft 1.21.2 - 1.21.4
+    Minecraft 1.21.5
+    Minecraft 1.21.6 - 1.21.8
+    Minecraft 1.21.9 - 26.2
+    Minecraft 26.3
+
+Known differences from the originals
+  - wobble only animates on 1.21.6 and newer.
